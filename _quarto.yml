@@ -1,21 +1,36 @@
 project:
   type: website
+  resources:
+    - "projects/llm-heuristics-biases/paper.html"
 
 website:
-  title: "chrisainsbusiness-a11y.github.io"
+  title: "Christian Ainsworth"
+  site-url: "https://chrisainsbusiness-a11y.github.io"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - text: Projects
+        menu:
+          - href: projects/llm-heuristics-biases.qmd
+            text: "Heuristics and Biases in LLMs"
+          - href: projects/bayesian-priors.qmd
+            text: "Prior Choice in Bayesian Models"
+          - href: projects/bemcrm.qmd
+            text: "BEMCRM: College WRs to the NFL"
+      - href: about.qmd
+        text: About
+    right:
+      - icon: github
+        href: https://github.com/chrisainsbusiness-a11y
+        aria-label: GitHub
+  page-footer:
+    center: "© 2026 Christian Ainsworth · Built with [Quarto](https://quarto.org)"
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: cosmo
     css: styles.css
     toc: true
 
 editor: visual
-

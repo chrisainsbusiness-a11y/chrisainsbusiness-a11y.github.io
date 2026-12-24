@@ -1,10 +1,44 @@
 ---
-title: "chrisainsbusiness-a11y.github.io"
+title: "Christian Ainsworth"
+subtitle: "Rapid decision-making · Attention · Quantitative methods"
+toc: false
 ---
 
-This is an interesting way to build website.
+I study how people make fast decisions under pressure, and how we can measure and train that skill.
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+My interest started in a high school classroom. While teaching at Windsor High School, I worked with student-athletes who struggled to make good decisions, both on the football field and off it. Trying to help them led me to Joan Vickers' work on the Quiet Eye and decision training, which changed how I understood the link between where people look, what they notice, and what they decide in the moment. Since then, I've been asking the same questions from different angles: What separates a fast, accurate decision from a fast, costly one? Can attention and decision-making be measured reliably enough to predict performance? And can they be trained?
 
-```{}
-```
+I'm finishing a B.S. in Psychology at the University of Missouri (May 2027) and preparing for a PhD in cognition and quantitative psychology. My long-term goal is to build, validate and apply cognitive assessments for athletes, in the spirit of tools like S2, to help players react faster and better and to give teams a clearer picture of how a player thinks.
+
+## Research interests
+
+- **Rapid decision-making:** how perception, attention and judgment combine when there is no time to deliberate
+- **Attention and distraction:** how people learn to ignore irrelevant information, and whether that learning transfers to new situations
+- **Cognitive assessment in sport:** reliable, valid measures of decision-making that predict real performance
+- **Bayesian methods:** hierarchical models that capture individual differences and learning over time
+
+## Projects
+
+::: {.project-card}
+### [Heuristics and Biases in Claude, ChatGPT, and Grok](projects/llm-heuristics-biases.qmd)
+
+Do AI models fall for the same thinking traps as people? I tested three large language models on classic judgment tasks (2,040 responses), with and without step-by-step prompting. They were nearly perfect on reasoning puzzles but still showed humanlike framing effects, and asking one model to reason made its bias larger, not smaller.
+
+[Read the case study →](projects/llm-heuristics-biases.qmd)
+:::
+
+::: {.project-card}
+### [Prior Choice in Bayesian Models of Memory and Aging](projects/bayesian-priors.qmd)
+
+A group project comparing how different prior choices change the conclusions drawn from a cognitive aging dataset. My part was the posterior predictive checks. Manuscript in preparation.
+
+[Read more →](projects/bayesian-priors.qmd)
+:::
+
+::: {.project-card}
+### [BEMCRM: Projecting College Wide Receivers to the NFL](projects/bemcrm.qmd)
+
+An independent Bayesian model that learns, one draft class at a time, which college receivers succeed in the NFL, with projections that show their uncertainty and explanations for each player. Built as a full-stack web app in Python and React.
+
+[Read more →](projects/bemcrm.qmd) · [Try the live app →](https://bemcrm.vercel.app/)
+:::

@@ -1,0 +1,32 @@
+---
+title: "BEMCRM: Projecting College Wide Receivers to the NFL"
+description: "A Bayesian model that learns, season by season, which college receivers succeed in the NFL."
+categories: [Bayesian methods, sports analytics, Python, React]
+toc: false
+---
+
+::: {.callout-note appearance="simple"}
+**Live app:** [Try BEMCRM →](https://bemcrm.vercel.app/)
+
+**Status:** ongoing independent project. Data collection and out-of-sample validation are in progress, so projections will change as the model learns.
+:::
+
+## Question
+
+Every year, NFL teams spend early draft picks on college wide receivers, and many of those picks don't work out. The **Bayesian Enhanced Monte Carlo Regression Model (BEMCRM)** asks how well a player's college production, athletic testing and development can predict his NFL career, and, just as important, how *uncertain* that prediction should be.
+
+## Approach
+
+- **Data:** about 290 wide receivers from the 2014–2026 draft classes, combining college production, athletic testing, breakout age, conference context, draft round and NFL outcomes, along with a structured film-evaluation framework I developed.
+- **Bayesian updating:** the model learns one draft class at a time. It predicts a class's NFL seasons from college data alone, compares them with what happened, and updates, with older classes weighted less as the game changes.
+- **Projections with uncertainty:** instead of a single number, each player gets a range of likely outcomes for receptions, yards, touchdowns and fantasy points through his first four seasons. College data counts for less as real NFL seasons come in.
+- **Explanations:** SHAP values show which factors pushed each player's projection up or down.
+- **Software:** a full-stack web app, with a Python backend (PyMC, FastAPI) and a React front end that shows projections, explanations and player comparisons.
+
+## What I've learned so far
+
+Early in-sample checks show the model beats a naive baseline by about 25% in prediction error. Its clearest strength so far is spotting likely busts before the draft, while picking out future elite receivers is much harder, partly because so few players reach that level. Out-of-sample, walk-forward validation is the next step before I trust it further.
+
+## Connection to my research
+
+The model is good at what players have *done*, but it can't see how they *think*. A natural next step is to treat cognitive measures, such as decision-making speed and attention, not as a bonus to a player's score but as information about how uncertain his projection is. That question links this project to my main interest: measuring rapid decision-making in athletes.

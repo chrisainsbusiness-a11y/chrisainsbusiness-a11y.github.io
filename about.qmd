@@ -1,8 +1,31 @@
 ---
 title: "About"
+toc: false
 ---
 
-About this site
+## Background
 
-```{}
-```
+I came to psychology by way of the classroom. Before studying psychology, I earned a B.S. in Secondary Education (Social Studies) and taught at Windsor High School, where coaching student-athletes through on-field and off-field decisions pulled me toward the science of how people decide under pressure. I've also worked as a professional writer for FanSided, which taught me to explain complicated ideas clearly and to a deadline.
+
+## Education
+
+- **B.S. in Psychology** (biology track), University of Missouri, expected May 2027
+- **B.S. in Secondary Education** (Social Studies), University of Missouri
+- **Associate's degree**, State Fair Community College
+
+Relevant coursework includes cognitive neuroscience, perception and thought, Bayesian methods, and research using AI.
+
+## Current work
+
+- **AI and judgment:** a study of heuristics and biases in large language models ([case study](projects/llm-heuristics-biases.qmd)), which I plan to develop into an undergraduate thesis.
+- **Attention research:** I'm developing a series of studies on how people learn to ignore distractions, starting with the reliability of attentional suppression measures in open data and building toward applications in sport, such as how quickly athletes learn to filter out new distractions.
+- **Bayesian modeling:** I worked on the posterior predictive checks for a group project on how prior choice affects conclusions in a cognitive aging dataset ([project page](projects/bayesian-priors.qmd); manuscript in preparation), and I built [BEMCRM](projects/bemcrm.qmd), a Bayesian model that projects college wide receivers' NFL careers ([live app](https://bemcrm.vercel.app/)).
+
+## Approach
+
+I care about measurement as much as theory. A test of decision-making is only useful if it is reliable, valid and predictive, so my work leans on hierarchical Bayesian models, careful validation and open, reproducible code.
+
+## Contact
+
+- GitHub: [chrisainsbusiness-a11y](https://github.com/chrisainsbusiness-a11y)
+- Email: <!-- add the address you want people to use -->

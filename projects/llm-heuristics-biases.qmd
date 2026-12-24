@@ -1,0 +1,47 @@
+---
+title: "Heuristics and Biases in Claude, ChatGPT, and Grok"
+description: "Do large language models fall for the same thinking traps as people, and does step-by-step reasoning help?"
+author: "Christian Ainsworth"
+date: 2026-12-15
+categories: [LLMs, judgment and decision making, R, Python]
+---
+
+::: {.callout-note appearance="simple"}
+**Full paper (APA):** [Read the paper](llm-heuristics-biases/paper.html) · **Code and data:** [GitHub repository](https://github.com/chrisainsbusiness-a11y/llm-heuristics-biases)
+:::
+
+## Question
+
+People rely on heuristics, rules of thumb that make hard judgments easier but produce predictable errors. Large language models learn from human-written text, so they might inherit the same errors. I asked whether current models show three classic biases, and whether prompting them to "think step by step" reduces those biases the way deliberate thinking helps people.
+
+## Design
+
+- **Models:** Claude Haiku 5.5, GPT-6 Luna, and Grok 4.20 (fast, non-reasoning versions), through each company's API
+- **Tasks:** the Cognitive Reflection Test, risky-choice framing (the "Asian disease problem"), and base-rate problems
+- **Items:** famous published items plus new versions with the same logic, to test for memorization
+- **Prompts:** a quick answer vs. "Let's think step by step"
+- **Scale:** 34 items × 2 prompt types × 3 models × 10 runs = **2,040 responses**, with option order counterbalanced
+
+## Findings
+
+**Reasoning puzzles were near ceiling.** About 97% of CRT and 94% of base-rate responses were correct, and new versions were answered as well as the famous originals. On engineer-lawyer problems, every model gave exactly the base rate every time, the opposite of human base-rate neglect.
+
+![Percentage correct by prompt, item version, and model.](llm-heuristics-biases/accuracy.png){fig-alt="Line charts of percentage correct. Most cells are near 100%. Under the quick-answer prompt, base-rate accuracy dips to about 70% for ChatGPT on original items and about 67% for Grok on novel items, and Claude stays near 86% on original CRT items under both prompts."}
+
+**Framing was where models looked human.** All three models chose the sure option in gain frames and shifted toward the gamble in loss frames. Step-by-step prompting shrank this effect for Claude (42 to 20 points) and ChatGPT (26 to 16) but more than doubled it for Grok (38 to 82), whose reasoning recognized the classic experiment and chose "the typical human answer."
+
+![Sure-option choices in gain and loss frames, by prompt. The dashed line shows humans from Tversky and Kahneman (1981).](llm-heuristics-biases/framing.png){fig-alt="Two panels comparing gain and loss frames. Under the quick-answer prompt, all models drop from about 100% sure choices in gain frames to 56 to 74% in loss frames. Under step-by-step prompting, Claude and ChatGPT stay high in loss frames while Grok drops to 16%, below the human 22%."}
+
+**Option order mattered.** Counterbalancing showed that Grok's quick answers mostly picked whichever option was listed second, so part of its quick-answer framing effect was position bias.
+
+## Takeaway
+
+Framing has no single correct answer, so models fall back on patterns learned from human writing, and how a model resolves that choice depends on how it was trained. Reasoning helped two models and made the third reproduce the textbook bias.
+
+## Why this matters to me
+
+My main interest is how people make fast decisions, and the gap between a quick intuitive answer and a slower, deliberate one sits at the center of that question. AI models offer an unusual test case: they can be asked the same question thousands of times, with and without time to "think," in a way no human participant can. This project also showed how much measurement details matter. Simply swapping the order of two options revealed a bias that would otherwise have looked like a framing effect, a lesson I take into my work on measuring attention and decision-making in people.
+
+## Citation
+
+Ainsworth, C. (2026). *Heuristics and biases in Claude, ChatGPT, and Grok* [Unpublished course paper]. University of Missouri.

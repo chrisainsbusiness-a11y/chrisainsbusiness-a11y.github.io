@@ -1,16 +1,184 @@
 [
   {
+    "objectID": "UPDATE_STEPS.html",
+    "href": "UPDATE_STEPS.html",
+    "title": "Updating your website",
+    "section": "",
+    "text": "Updating your website\n\nOpen your website folder on your computer (the one with chrisainsbusiness-a11y.github.io.Rproj).\nCopy everything from this zip into it, replacing _quarto.yml, index.qmd, about.qmd and styles.css, and adding the projects folder.\nOpen the .Rproj file in RStudio. Read through index.qmd, about.qmd and projects/llm-heuristics-biases.qmd, adjust anything you want, and add your email on the About page if you want one.\nIn RStudio’s Terminal tab, run:\nquarto publish gh-pages\nAnswer Y when it asks to publish. It renders the site and updates the gh-pages branch, which is what your website shows.\nWait a minute, then visit https://chrisainsbusiness-a11y.github.io\n\nTo keep the source files on GitHub too, upload the changed files to the main branch (Add file → Upload files), or commit and push them from RStudio’s Git tab.\nThe project page links to https://github.com/chrisainsbusiness-a11y/llm-heuristics-biases, so create that repository too (see GITHUB_SETUP.md in the paper’s repository zip), or remove that link."
+  },
+  {
+    "objectID": "projects/bemcrm.html",
+    "href": "projects/bemcrm.html",
+    "title": "BEMCRM: Projecting College Wide Receivers to the NFL",
+    "section": "",
+    "text": "Live app: Try BEMCRM →\nStatus: ongoing independent project. Data collection and out-of-sample validation are in progress, so projections will change as the model learns."
+  },
+  {
+    "objectID": "projects/bemcrm.html#question",
+    "href": "projects/bemcrm.html#question",
+    "title": "BEMCRM: Projecting College Wide Receivers to the NFL",
+    "section": "Question",
+    "text": "Question\nEvery year, NFL teams spend early draft picks on college wide receivers, and many of those picks don’t work out. The Bayesian Enhanced Monte Carlo Regression Model (BEMCRM) asks how well a player’s college production, athletic testing and development can predict his NFL career, and, just as important, how uncertain that prediction should be."
+  },
+  {
+    "objectID": "projects/bemcrm.html#approach",
+    "href": "projects/bemcrm.html#approach",
+    "title": "BEMCRM: Projecting College Wide Receivers to the NFL",
+    "section": "Approach",
+    "text": "Approach\n\nData: about 290 wide receivers from the 2014–2026 draft classes, combining college production, athletic testing, breakout age, conference context, draft round and NFL outcomes, along with a structured film-evaluation framework I developed.\nBayesian updating: the model learns one draft class at a time. It predicts a class’s NFL seasons from college data alone, compares them with what happened, and updates, with older classes weighted less as the game changes.\nProjections with uncertainty: instead of a single number, each player gets a range of likely outcomes for receptions, yards, touchdowns and fantasy points through his first four seasons. College data counts for less as real NFL seasons come in.\nExplanations: SHAP values show which factors pushed each player’s projection up or down.\nSoftware: a full-stack web app, with a Python backend (PyMC, FastAPI) and a React front end that shows projections, explanations and player comparisons."
+  },
+  {
+    "objectID": "projects/bemcrm.html#what-ive-learned-so-far",
+    "href": "projects/bemcrm.html#what-ive-learned-so-far",
+    "title": "BEMCRM: Projecting College Wide Receivers to the NFL",
+    "section": "What I’ve learned so far",
+    "text": "What I’ve learned so far\nEarly in-sample checks show the model beats a naive baseline by about 25% in prediction error. Its clearest strength so far is spotting likely busts before the draft, while picking out future elite receivers is much harder, partly because so few players reach that level. Out-of-sample, walk-forward validation is the next step before I trust it further."
+  },
+  {
+    "objectID": "projects/bemcrm.html#connection-to-my-research",
+    "href": "projects/bemcrm.html#connection-to-my-research",
+    "title": "BEMCRM: Projecting College Wide Receivers to the NFL",
+    "section": "Connection to my research",
+    "text": "Connection to my research\nThe model is good at what players have done, but it can’t see how they think. A natural next step is to treat cognitive measures, such as decision-making speed and attention, not as a bonus to a player’s score but as information about how uncertain his projection is. That question links this project to my main interest: measuring rapid decision-making in athletes."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "chrisainsbusiness-a11y.github.io",
+    "title": "Christian Ainsworth",
     "section": "",
-    "text": "This is an interesting way to build website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "I study how people make fast decisions under pressure, and how we can measure and train that skill.\nMy interest started in a high school classroom. While teaching at Windsor High School, I worked with student-athletes who struggled to make good decisions, both on the football field and off it. Trying to help them led me to Joan Vickers’ work on the Quiet Eye and decision training, which changed how I understood the link between where people look, what they notice, and what they decide in the moment. Since then, I’ve been asking the same questions from different angles: What separates a fast, accurate decision from a fast, costly one? Can attention and decision-making be measured reliably enough to predict performance? And can they be trained?\nI’m finishing a B.S. in Psychology at the University of Missouri (May 2027) and preparing for a PhD in cognition and quantitative psychology. My long-term goal is to build, validate and apply cognitive assessments for athletes, in the spirit of tools like S2, to help players react faster and better and to give teams a clearer picture of how a player thinks."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Christian Ainsworth",
+    "section": "Research interests",
+    "text": "Research interests\n\nRapid decision-making: how perception, attention and judgment combine when there is no time to deliberate\nAttention and distraction: how people learn to ignore irrelevant information, and whether that learning transfers to new situations\nCognitive assessment in sport: reliable, valid measures of decision-making that predict real performance\nBayesian methods: hierarchical models that capture individual differences and learning over time"
+  },
+  {
+    "objectID": "index.html#projects",
+    "href": "index.html#projects",
+    "title": "Christian Ainsworth",
+    "section": "Projects",
+    "text": "Projects\n\nHeuristics and Biases in Claude, ChatGPT, and Grok\nDo AI models fall for the same thinking traps as people? I tested three large language models on classic judgment tasks (2,040 responses), with and without step-by-step prompting. They were nearly perfect on reasoning puzzles but still showed humanlike framing effects, and asking one model to reason made its bias larger, not smaller.\nRead the case study →\n\n\nPrior Choice in Bayesian Models of Memory and Aging\nA group project comparing how different prior choices change the conclusions drawn from a cognitive aging dataset. My part was the posterior predictive checks. Manuscript in preparation.\nRead more →\n\n\nBEMCRM: Projecting College Wide Receivers to the NFL\nAn independent Bayesian model that learns, one draft class at a time, which college receivers succeed in the NFL, with projections that show their uncertainty and explanations for each player. Built as a full-stack web app in Python and React.\nRead more → · Try the live app →"
   },
   {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this site"
+    "text": "I came to psychology by way of the classroom. Before studying psychology, I earned a B.S. in Secondary Education (Social Studies) and taught at Windsor High School, where coaching student-athletes through on-field and off-field decisions pulled me toward the science of how people decide under pressure. I’ve also worked as a professional writer for FanSided, which taught me to explain complicated ideas clearly and to a deadline."
+  },
+  {
+    "objectID": "about.html#background",
+    "href": "about.html#background",
+    "title": "About",
+    "section": "",
+    "text": "I came to psychology by way of the classroom. Before studying psychology, I earned a B.S. in Secondary Education (Social Studies) and taught at Windsor High School, where coaching student-athletes through on-field and off-field decisions pulled me toward the science of how people decide under pressure. I’ve also worked as a professional writer for FanSided, which taught me to explain complicated ideas clearly and to a deadline."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About",
+    "section": "Education",
+    "text": "Education\n\nB.S. in Psychology (biology track), University of Missouri, expected May 2027\nB.S. in Secondary Education (Social Studies), University of Missouri\nAssociate’s degree, State Fair Community College\n\nRelevant coursework includes cognitive neuroscience, perception and thought, Bayesian methods, and research using AI."
+  },
+  {
+    "objectID": "about.html#current-work",
+    "href": "about.html#current-work",
+    "title": "About",
+    "section": "Current work",
+    "text": "Current work\n\nAI and judgment: a study of heuristics and biases in large language models (case study), which I plan to develop into an undergraduate thesis.\nAttention research: I’m developing a series of studies on how people learn to ignore distractions, starting with the reliability of attentional suppression measures in open data and building toward applications in sport, such as how quickly athletes learn to filter out new distractions.\nBayesian modeling: I worked on the posterior predictive checks for a group project on how prior choice affects conclusions in a cognitive aging dataset (project page; manuscript in preparation), and I built BEMCRM, a Bayesian model that projects college wide receivers’ NFL careers (live app)."
+  },
+  {
+    "objectID": "about.html#approach",
+    "href": "about.html#approach",
+    "title": "About",
+    "section": "Approach",
+    "text": "Approach\nI care about measurement as much as theory. A test of decision-making is only useful if it is reliable, valid and predictive, so my work leans on hierarchical Bayesian models, careful validation and open, reproducible code."
+  },
+  {
+    "objectID": "about.html#contact",
+    "href": "about.html#contact",
+    "title": "About",
+    "section": "Contact",
+    "text": "Contact\n\nGitHub: chrisainsbusiness-a11y\nEmail: cmafw7@umsystem.edu"
+  },
+  {
+    "objectID": "projects/bayesian-priors.html",
+    "href": "projects/bayesian-priors.html",
+    "title": "Prior Choice in Bayesian Models of Memory and Aging",
+    "section": "",
+    "text": "Status: manuscript in preparation. Results will be added once the paper is public."
+  },
+  {
+    "objectID": "projects/bayesian-priors.html#question",
+    "href": "projects/bayesian-priors.html#question",
+    "title": "Prior Choice in Bayesian Models of Memory and Aging",
+    "section": "Question",
+    "text": "Question\nBayesian models require priors, and different reasonable choices can lead to different conclusions. This group project, from a graduate course in Bayesian methods, compares how several prior choices affect the conclusions drawn from a cognitive aging dataset on memory specificity (Greene & Naveh-Benjamin, 2020)."
+  },
+  {
+    "objectID": "projects/bayesian-priors.html#my-role",
+    "href": "projects/bayesian-priors.html#my-role",
+    "title": "Prior Choice in Bayesian Models of Memory and Aging",
+    "section": "My role",
+    "text": "My role\nMy part was the posterior predictive checks: testing whether data simulated from each fitted model look like the real data, to see where models with different priors succeed or fail at capturing the observed patterns."
+  },
+  {
+    "objectID": "projects/bayesian-priors.html#why-it-matters-to-me",
+    "href": "projects/bayesian-priors.html#why-it-matters-to-me",
+    "title": "Prior Choice in Bayesian Models of Memory and Aging",
+    "section": "Why it matters to me",
+    "text": "Why it matters to me\nAny test of attention or decision-making needs models that capture individual differences honestly. This project sharpened how I check whether a model fits the data and how sensitive its conclusions are to the assumptions behind it."
+  },
+  {
+    "objectID": "projects/llm-heuristics-biases.html",
+    "href": "projects/llm-heuristics-biases.html",
+    "title": "Heuristics and Biases in Claude, ChatGPT, and Grok",
+    "section": "",
+    "text": "Full paper (APA): Read the paper · Code and data: GitHub repository"
+  },
+  {
+    "objectID": "projects/llm-heuristics-biases.html#question",
+    "href": "projects/llm-heuristics-biases.html#question",
+    "title": "Heuristics and Biases in Claude, ChatGPT, and Grok",
+    "section": "Question",
+    "text": "Question\nPeople rely on heuristics, rules of thumb that make hard judgments easier but produce predictable errors. Large language models learn from human-written text, so they might inherit the same errors. I asked whether current models show three classic biases, and whether prompting them to “think step by step” reduces those biases the way deliberate thinking helps people."
+  },
+  {
+    "objectID": "projects/llm-heuristics-biases.html#design",
+    "href": "projects/llm-heuristics-biases.html#design",
+    "title": "Heuristics and Biases in Claude, ChatGPT, and Grok",
+    "section": "Design",
+    "text": "Design\n\nModels: Claude Haiku 5.5, GPT-6 Luna, and Grok 4.20 (fast, non-reasoning versions), through each company’s API\nTasks: the Cognitive Reflection Test, risky-choice framing (the “Asian disease problem”), and base-rate problems\nItems: famous published items plus new versions with the same logic, to test for memorization\nPrompts: a quick answer vs. “Let’s think step by step”\nScale: 34 items × 2 prompt types × 3 models × 10 runs = 2,040 responses, with option order counterbalanced"
+  },
+  {
+    "objectID": "projects/llm-heuristics-biases.html#findings",
+    "href": "projects/llm-heuristics-biases.html#findings",
+    "title": "Heuristics and Biases in Claude, ChatGPT, and Grok",
+    "section": "Findings",
+    "text": "Findings\nReasoning puzzles were near ceiling. About 97% of CRT and 94% of base-rate responses were correct, and new versions were answered as well as the famous originals. On engineer-lawyer problems, every model gave exactly the base rate every time, the opposite of human base-rate neglect.\n\n\n\nPercentage correct by prompt, item version, and model.\n\n\nFraming was where models looked human. All three models chose the sure option in gain frames and shifted toward the gamble in loss frames. Step-by-step prompting shrank this effect for Claude (42 to 20 points) and ChatGPT (26 to 16) but more than doubled it for Grok (38 to 82), whose reasoning recognized the classic experiment and chose “the typical human answer.”\n\n\n\nSure-option choices in gain and loss frames, by prompt. The dashed line shows humans from Tversky and Kahneman (1981).\n\n\nOption order mattered. Counterbalancing showed that Grok’s quick answers mostly picked whichever option was listed second, so part of its quick-answer framing effect was position bias."
+  },
+  {
+    "objectID": "projects/llm-heuristics-biases.html#takeaway",
+    "href": "projects/llm-heuristics-biases.html#takeaway",
+    "title": "Heuristics and Biases in Claude, ChatGPT, and Grok",
+    "section": "Takeaway",
+    "text": "Takeaway\nFraming has no single correct answer, so models fall back on patterns learned from human writing, and how a model resolves that choice depends on how it was trained. Reasoning helped two models and made the third reproduce the textbook bias."
+  },
+  {
+    "objectID": "projects/llm-heuristics-biases.html#why-this-matters-to-me",
+    "href": "projects/llm-heuristics-biases.html#why-this-matters-to-me",
+    "title": "Heuristics and Biases in Claude, ChatGPT, and Grok",
+    "section": "Why this matters to me",
+    "text": "Why this matters to me\nMy main interest is how people make fast decisions, and the gap between a quick intuitive answer and a slower, deliberate one sits at the center of that question. AI models offer an unusual test case: they can be asked the same question thousands of times, with and without time to “think,” in a way no human participant can. This project also showed how much measurement details matter. Simply swapping the order of two options revealed a bias that would otherwise have looked like a framing effect, a lesson I take into my work on measuring attention and decision-making in people."
+  },
+  {
+    "objectID": "projects/llm-heuristics-biases.html#citation",
+    "href": "projects/llm-heuristics-biases.html#citation",
+    "title": "Heuristics and Biases in Claude, ChatGPT, and Grok",
+    "section": "Citation",
+    "text": "Citation\nAinsworth, C. (2026). Heuristics and biases in Claude, ChatGPT, and Grok [Unpublished course paper]. University of Missouri."
   }
 ]

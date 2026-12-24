@@ -1,1 +1,8 @@
 /* css styles */
+.project-card {
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
+}
+.project-card h3 { margin-top: 0; }

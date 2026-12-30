@@ -1,0 +1,23 @@
+/*-- scss:defaults --*/
+$mizzou-gold: #F1B82D;
+$body-bg: #111111;
+$body-color: #e8e8e8;
+$link-color: $mizzou-gold;
+$primary: $mizzou-gold;
+$navbar-bg: #000000;
+$navbar-fg: #ffffff;
+$navbar-hl: $mizzou-gold;
+$footer-bg: #000000;
+$footer-fg: #bdbdbd;
+$headings-color: #ffffff;
+$code-bg: #1e1e1e;
+
+/*-- scss:rules --*/
+.navbar { border-bottom: 4px solid $mizzou-gold; }
+.nav-footer { border-top: 4px solid $mizzou-gold; }
+.nav-footer a { color: $mizzou-gold; }
+h2 { border-bottom: 2px solid $mizzou-gold; padding-bottom: .25rem; }
+.project-card { border-color: #333 !important; border-left: 5px solid $mizzou-gold !important; }
+.quarto-title .quarto-categories .quarto-category { border-color: $mizzou-gold; color: $mizzou-gold; }
+.callout { background-color: #1b1b1b; }
+.callout.callout-note { border-left-color: $mizzou-gold !important; }
